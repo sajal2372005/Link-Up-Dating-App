@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "456958826200",
+    "project_id": "dattingapp-3ea87",
+    "storage_bucket": "dattingapp-3ea87.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:456958826200:android:4ba66bf479a3b48cdd69ad",
+        "android_client_info": {
+          "package_name": "com.example.dattingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWO0nTKcCLv5EclWI_LHjZiWYqcfx7qsI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
